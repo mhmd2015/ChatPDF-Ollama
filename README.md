@@ -1,5 +1,7 @@
 # ChatPDF - AI-Powered Document Chat Application
 
+## More Links
+- [Add semantic search to Jellyfin with the .NET AI stack](https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/?ocid=dotnet_eml_tnp_autoid365_image)
 > **Transform your PDFs into conversational knowledge with AI-powered chat**
 
 ChatPDF is a modern web application that allows users to upload PDF documents and engage in intelligent conversations about their content using advanced AI technologies. Built with .NET 9, Blazor Server, and cutting-edge AI tools, it provides a seamless experience for document analysis and information retrieval.
